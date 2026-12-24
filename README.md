@@ -2,7 +2,7 @@
 
 A modpack for [Dirt Town Mod Studio](https://github.com/Dopemodz420/DirtTown-ModStudio), by Dopemodz420.
 
-**All Mods v1** — 83 mods (43 vehicles, 2 maps and sites, 38 code mods). All mod files are inside the pack.
+**Dirt-Town-Mod-List (v2)** — 95 mods (43 vehicles, 1 map, 51 code mods). All mod files are inside the pack.
 
 ## Install with Import from link
 
@@ -14,7 +14,7 @@ A modpack for [Dirt Town Mod Studio](https://github.com/Dopemodz420/DirtTown-Mod
    https://github.com/Dopemodz420/dirt-town-mod-pack/releases/latest
    ```
 
-4. Click **Download and import…**. The pack is about 408 MB, so wait for the download to finish.
+4. Click **Download and import…**. The pack is about 435 MB, so wait for the download to finish.
 5. The **Import modpack** dialog shows the pack, the mod list and the **Mod loader** row.
    If the row says **Not installed**, click **Install loader**.
 6. Click **Import modpack**. The app makes a backup first.
@@ -22,7 +22,7 @@ A modpack for [Dirt Town Mod Studio](https://github.com/Dopemodz420/DirtTown-Mod
 Direct link to the pack file (same file):
 
 ```
-https://github.com/Dopemodz420/dirt-town-mod-pack/releases/download/v1/All.Modsv1.dtstudio-pack.zip
+https://github.com/Dopemodz420/dirt-town-mod-pack/releases/download/v2/Dirt-Town-Mod-List.dtstudio-pack.zip
 ```
 
 You can also download the ZIP from the [Releases page](../../releases) and use **Import modpack…** in the app.
