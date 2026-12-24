@@ -22,7 +22,7 @@ A modpack for [Dirt Town Mod Studio](https://github.com/Dopemodz420/DirtTown-Mod
 Direct link to the pack file (same file):
 
 ```
-https://github.com/Dopemodz420/dirt-town-mod-pack/releases/download/v1/All-Modsv1.dtstudio-pack.zip
+https://github.com/Dopemodz420/dirt-town-mod-pack/releases/download/v1/All.Modsv1.dtstudio-pack.zip
 ```
 
 You can also download the ZIP from the [Releases page](../../releases) and use **Import modpack…** in the app.
