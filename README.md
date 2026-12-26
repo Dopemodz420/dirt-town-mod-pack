@@ -2,7 +2,7 @@
 
 A modpack for [Dirt Town Mod Studio](https://github.com/Dopemodz420/DirtTown-ModStudio), by Dopemodz420.
 
-128 mods (81 vehicles, 1 map, 46 code mods) The pack is about 466 MB.
+124 mods (80 vehicles, 1 map, 43 code mods) The pack is about 459 MB.
 
 ## Install with Import from link
 
